@@ -77,3 +77,19 @@ ServerData
 # Scènes et caches auto-générés dans Assets
 [Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 [Aa]ssets/[Ss]ceneDependencyCache*
+# IDE
+.idea/
+
+# Imported copy of the package sample (the source is com.sutakos.pascache/Samples~)
+HackathonOutline/Assets/Samples/
+HackathonOutline/Assets/Samples.meta
+
+# Empty folders recreated by Unity in the package
+com.sutakos.pascache/Editor/
+com.sutakos.pascache/Editor.meta
+com.sutakos.pascache/Samples/
+com.sutakos.pascache/Samples.meta
+com.sutakos.pascache/Scripts/
+com.sutakos.pascache/Scripts.meta
+com.sutakos.pascache/Tests/
+com.sutakos.pascache/Tests.meta

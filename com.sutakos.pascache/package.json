@@ -1,20 +1,23 @@
 {
-	"name": "com.sutakos.pascache",
-	"displayName":"PasCache",
-	"version": "0.1.0",
-	"unity": "6000.6",
-	"unityRelease": "10f1",
-	"description": "Replace this with your own description of the package. \n\nFor best results, use this text to summarize: \n\u25AA What the package does \n\u25AA How it can benefit the user \n\nNote: Special formatting characters are supported, including line breaks ('\\n') and bullets ('\\u25AA').",
-	"dependencies": {
-		"com.unity.test-framework": "1.6.0"
-	},
-	"author": {
-		"name": "sutakos",
-		"url": "http://www.example.com",
-		"email": "example@email.com"
-	},
-	"changelogUrl": "https://example.com/changelog.html",
-	"documentationUrl": "https://example.com/",
-	"licensesUrl": "https://example.com/licensing.html",
-	"hideInEditor": false
+  "name": "com.sutakos.pascache",
+  "displayName": "PasCache",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "description": "Hide or shrink objects that block the view (walls, roofs, trees...) with a smooth animation.\n\n▪ HideableObject: the effect (Opacity or Scale), with duration, easing curve and events\n▪ Ready-to-use triggers: camera occlusion and trigger zone\n▪ Works with any trigger: call Hide(), Show() or Toggle() from your own scripts or a UI button",
+  "dependencies": {
+    "com.unity.inputsystem": "1.20.1"
+  },
+  "author": {
+    "name": "Guillaume Chaveau and Lucas Lablanche",
+    "url": "https://github.com/sutakos/Hackathon4ARVJV"
+  },
+  "documentationUrl": "https://github.com/sutakos/Hackathon4ARVJV/blob/master/com.sutakos.pascache/Documentation/index.md",
+  "hideInEditor": false,
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Demo scene showing the two ready-to-use triggers: camera occlusion and trigger zone.",
+      "path": "Samples~/Demo"
+    }
+  ]
 }
